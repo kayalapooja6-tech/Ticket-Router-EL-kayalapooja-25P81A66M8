@@ -1,0 +1,18 @@
+cmd: python -m src.prepare
+deps:
+- path: src/prepare.py
+  hash: md5
+  md5: 9d37c64d3e09a1923bab43a1d8cc8139
+  size: 2849
+params:
+  params.yaml:
+    data:
+      source: tickets
+      test_size: 0.2
+      seed: 42
+outs:
+- path: data/prepared
+  hash: md5
+  md5: 9ac91afaa48633cbe793ba4bc24f61ed.dir
+  size: 9273004
+  nfiles: 2
