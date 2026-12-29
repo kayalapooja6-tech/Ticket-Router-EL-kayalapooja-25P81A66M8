@@ -1,39 +1,8 @@
-__pycache__/
-mlruns/
-mlartifacts/
-mlflow.db
-logs/
-reports/
-build/
-data/prepared
-/models
-
-# Python
+frontend/node_modules/
+frontend/.env.local
 __pycache__/
 *.py[cod]
-.pytest_cache/
+.dvc/cache/
+.dvc/tmp/
 
-# Local database and logs
-*.db
-*.sqlite
-*.sqlite3
-*.log
-
-# Frontend dependencies and builds
-frontend/node_modules/
-frontend/dist/
-frontend/.env
-frontend/.env.*
-!frontend/.env.example
-
-# Environment secrets
-.env
-.env.*
-!.env.example
-
-# Temporary files
-.DS_Store
-.ipynb_checkpoints/
-
-# Runtime-generated files (URLs, logs, process state)
-runtime/
+models/
