@@ -4,3 +4,5 @@ __pycache__/
 *.py[cod]
 .dvc/cache/
 .dvc/tmp/
+
+models/
