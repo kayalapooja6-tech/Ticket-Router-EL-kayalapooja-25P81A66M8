@@ -7,7 +7,7 @@ ENV PYTHONDONTWRITEBYTECODE=1
 
 COPY requirements-serve.txt .
 
-RUN pip install --no-cache-dir -r requirements-serve.txt
+RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu 'torch>=2.3' && pip install --no-cache-dir -r requirements-serve.txt
 
 COPY app/ ./app/
 COPY src/ ./src/
